@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agrinho BioTech - Inovação & Ciência Tecnológica</title>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&family=Rubik+Dirt&family=Sedgwick+Ave&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,6 +15,7 @@
             <ul class="nav-links">
                 <li><a href="#inicio">// Início</a></li>
                 <li><a href="#importancia">// Inovação</a></li>
+                <li><a href="#ciencia-tech">// Ciência Tech</a></li>
                 <li><a href="#tecnologias">// TechDocs</a></li>
             </ul>
             <button id="theme-toggle" class="theme-btn" onclick="document.body.classList.toggle('light-mode')">⚡ Toggle_Mode</button>
@@ -31,6 +32,59 @@
     <section id="importancia" class="about">
         <h2>A Importância da Ciência Preditiva & Inteligência Artificial</h2>
         <p>A integração de ciência de dados e engenharia biológica revoluciona o monitoramento do campo. Com análise em tempo real, otimizamos o processamento de recursos naturais e implementamos sistemas autônomos de alta precisão e sustentabilidade.</p>
+    </section>
+
+    <section id="ciencia-tech" class="science-tech">
+        <h2>🔬 A Fronteira da Ciência Tecnológica no Campo</h2>
+        <p style="font-size: 1.1rem; line-height: 1.8; text-align: center;">
+            A Ciência Tecnológica aplicada à agricultura une pilares da <strong>física quântica</strong>, <strong>biologia molecular</strong> e <strong>supercomputação</strong> para transformar dados brutos em decisões agrícolas instantâneas.
+        </p>
+
+        <div class="science-grid">
+            <div class="science-item">
+                <h4>01. Genômica & Bioinformática</h4>
+                <p>Processamento computacional de sequenciamento de DNA para criar culturas agrícolas mais resistentes a secas extremas e pragas sem necessidade de defensivos agressivos.</p>
+            </div>
+
+            <div class="science-item">
+                <h4>02. Drones & Visão Computacional</h4>
+                <p>Mapeamento espectral aéreo capaz de identificar deficiências nutricionais nas plantas folha por folha, reduzindo desperdícios na aplicação de fertilizantes.</p>
+            </div>
+
+            <div class="science-item">
+                <h4>03. Gêmeos Digitais (Digital Twins)</h4>
+                <p>Criação de réplicas virtuais em tempo real de fazendas inteiras no computador, permitindo simular safras futuras e prever condições meteorológicas críticas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="terminal-container">
+        <div class="terminal-box">
+            <div class="terminal-header">
+                <span class="terminal-dot dot-red"></span>
+                <span class="terminal-dot dot-yellow"></span>
+                <span class="terminal-dot dot-green"></span>
+            </div>
+            <p class="terminal-command">$ agrinho-system --status</p>
+            <p class="terminal-output">[OK] Conexão com sensores de campo restabelecida.</p>
+            <p class="terminal-output">[OK] Algoritmo preditivo atualizado para v2.4.</p>
+            <p class="terminal-output">[OK] Análise genômica em tempo real ativada.</p>
+        </div>
+    </section>
+
+    <section class="metrics-section">
+        <div class="metric-card">
+            <h3>+45%</h3>
+            <p>Eficiência Hídrica</p>
+        </div>
+        <div class="metric-card">
+            <h3>99.4%</h3>
+            <p>Precisão Preditiva</p>
+        </div>
+        <div class="metric-card">
+            <h3>-30%</h3>
+            <p>Emissão de Carbono</p>
+        </div>
     </section>
 
     <section id="tecnologias" class="cards-container">
@@ -53,8 +107,18 @@
         </div>
     </section>
 
+    <section style="text-align: center; padding: 3rem 1rem; max-width: 600px; margin: 0 auto;">
+        <h3 style="font-family: 'Rubik Dirt', cursive; color: #d900ff; font-size: 2rem; margin-bottom: 0.5rem;">Fique por dentro das atualizações</h3>
+        <p style="font-size: 1rem; color: #e0e0e0;">Inscreva-se para receber novos artigos e boletins sobre BioTech.</p>
+        <form style="display: flex; gap: 10px; margin-top: 1.5rem;" onsubmit="event.preventDefault(); alert('Inscrição realizada!');">
+            <input type="email" placeholder="seu-email@tech.com" required style="flex: 1; padding: 0.8rem 1rem; border-radius: 6px; border: 1px solid #d900ff; background: rgba(0, 0, 0, 0.5); color: #fff; font-family: 'Fira Code', monospace; outline: none;">
+            <button class="theme-btn" type="submit">Subscrever</button>
+        </form>
+    </section>
+
     <footer>
         <p>&lt;Desenvolvido por: Adryan Daniel de Paula Rodrigues /&gt;</p>
     </footer>
+
 </body>
 </html>
