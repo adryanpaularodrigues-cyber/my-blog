@@ -1,9 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Rubik+Dirt&family=Sedgwick+Ave&display=swap');
+
+/* 1. ROLAGEM SUAVE (Smooth Scroll) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 2. BARRA DE ROLAGEM CUSTOMIZADA NEON */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d900ff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #d900ff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9900cc;
+}
+
 /* Reset Geral */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Permanent Marker', 'Impact', sans-serif;
 }
 
 body {
@@ -14,10 +39,11 @@ body {
     transition: background-color 0.4s, color 0.4s; /* Transição suave ao mudar o modo */
 }
 
-/* Aplicando fontes marcantes apenas nos Títulos */
+/* Aplicando estilo Grafite de Rua nos Títulos */
 h1, h2, h3, .logo {
-    font-family: 'Montserrat', 'Arial Black', sans-serif;
-    letter-spacing: 1px;
+    font-family: 'Rubik Dirt', 'Sedgwick Ave', cursive;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 /* Menu de Navegação */
@@ -35,9 +61,15 @@ h1, h2, h3, .logo {
 }
 
 .logo {
-    font-size: 2.2rem; 
+    font-size: 2.5rem; 
     font-weight: 900;
     color: #d900ff; /* Magenta principal */
+    text-shadow: 
+        2px 2px 0px #000,
+        -2px -2px 0px #000,
+        2px -2px 0px #000,
+        -2px 2px 0px #000,
+        0 0 10px #d900ff; /* Efeito de brilho neon/spray */
 }
 
 .nav-links {
@@ -47,9 +79,10 @@ h1, h2, h3, .logo {
 }
 
 .nav-links a {
+    font-family: 'Sedgwick Ave', cursive;
     text-decoration: none;
     color: #ffffff; 
-    font-size: 1.3rem; 
+    font-size: 1.4rem; 
     font-weight: 600;
     transition: color 0.3s;
 }
@@ -90,10 +123,14 @@ h1, h2, h3, .logo {
 }
 
 .hero-content h1 {
-    font-family: 'Permanent Marker', sans-serif; 
-    font-size: 4.8rem; 
+    font-family: 'Rubik Dirt', cursive; 
+    font-size: 5.2rem; 
     margin-bottom: 1.5rem;
-    text-shadow: 4px 4px 0px #5c0066; /* Sombra magenta escura */
+    color: #ffffff;
+    /* Sombra dupla estilo grafitagem 3D */
+    text-shadow: 
+        4px 4px 0px #d900ff,
+        8px 8px 0px #000000;
 }
 
 .hero-content p {
@@ -105,17 +142,18 @@ h1, h2, h3, .logo {
 
 /* Seção Importância */
 .about {
-    padding: 6rem 2rem;
+    padding: 6rem 2rem 3rem 2rem;
     text-align: center;
     max-width: 900px;
     margin: 0 auto;
 }
 
 .about h2 {
+    font-family: 'Rubik Dirt', cursive;
     color: #d900ff; 
     margin-bottom: 1.5rem;
-    font-size: 3.2rem; 
-    text-shadow: 2px 2px 0px #000;
+    font-size: 3.5rem; 
+    text-shadow: 3px 3px 0px #000000, 0 0 15px rgba(217, 0, 255, 0.6);
 }
 
 .about p {
@@ -124,13 +162,141 @@ h1, h2, h3, .logo {
     transition: color 0.4s;
 }
 
+/* NOVA SEÇÃO: Ciência Tecnológica */
+.science-tech {
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    background: rgba(26, 0, 26, 0.6);
+    border: 2px solid #d900ff;
+    box-shadow: 0 0 20px rgba(217, 0, 255, 0.15);
+    clip-path: polygon(0% 0%, 95% 0%, 100% 5%, 100% 100%, 5% 100%, 0% 95%);
+    transition: background-color 0.4s, border-color 0.4s;
+}
+
+.science-tech h2 {
+    font-family: 'Rubik Dirt', cursive;
+    font-size: 2.8rem;
+    color: #d900ff;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 0px #000000;
+}
+
+.science-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2.5rem;
+}
+
+.science-item {
+    background: #0a000a;
+    padding: 1.8rem;
+    border-left: 4px solid #d900ff;
+    border-radius: 4px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.science-item:hover {
+    transform: translateY(-5px);
+    background: #1a001a;
+}
+
+.science-item h4 {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.2rem;
+    color: #d900ff;
+    margin-bottom: 0.8rem;
+}
+
+.science-item p {
+    font-size: 1.05rem;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* COMPONENTE: Terminal do Desenvolvedor */
+.terminal-container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 5%;
+}
+
+.terminal-box {
+    background: #0d0d0d;
+    border: 1px solid #d900ff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    font-family: 'Fira Code', monospace;
+    box-shadow: 0 4px 15px rgba(217, 0, 255, 0.2);
+}
+
+.terminal-header {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.terminal-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot-red { background: #ff5f56; }
+.dot-yellow { background: #ffbd2e; }
+.dot-green { background: #27c93f; }
+
+.terminal-command {
+    color: #d900ff;
+    margin: 0;
+    font-weight: bold;
+}
+
+.terminal-output {
+    color: #8b949e;
+    margin: 5px 0 0 0;
+}
+
+/* COMPONENTE: Dashboard de Métricas */
+.metrics-section {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.5rem;
+    padding: 3rem 2rem;
+    background: rgba(217, 0, 255, 0.05);
+    border: 1px dashed #d900ff;
+    border-radius: 12px;
+    margin: 4rem auto;
+    max-width: 1200px;
+    flex-wrap: wrap;
+}
+
+.metric-card {
+    text-align: center;
+    min-width: 180px;
+}
+
+.metric-card h3 {
+    font-family: 'Fira Code', monospace;
+    font-size: 2.8rem;
+    color: #d900ff;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(217, 0, 255, 0.4);
+}
+
+.metric-card p {
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
 /* Cards */
 .cards-container {
     display: flex;
     justify-content: center;
     gap: 3rem; 
     flex-wrap: wrap;
-    padding: 0 5% 8rem 5%;
+    padding: 4rem 5% 8rem 5%;
 }
 
 .card {
@@ -193,11 +359,13 @@ h1, h2, h3, .logo {
 }
 
 .card h3 {
+    font-family: 'Sedgwick Ave', cursive;
     color: #ffffff;
     margin-bottom: 1rem;
-    font-size: 2rem; 
+    font-size: 2.2rem; 
     padding: 0 1.5rem;
     transition: color 0.4s;
+    text-shadow: 2px 2px 0px #000000;
 }
 
 .card p {
@@ -242,6 +410,23 @@ body.light-mode .about p {
     color: #333333;
 }
 
+body.light-mode .science-tech {
+    background: #ffffff;
+    border-color: #d900ff;
+}
+
+body.light-mode .science-item {
+    background: #f5e6fa;
+}
+
+body.light-mode .science-item p {
+    color: #333333;
+}
+
+body.light-mode .terminal-box {
+    background: #111111;
+}
+
 body.light-mode .card {
     background-color: #ffffff;
     border: 2px solid #d900ff;
@@ -284,8 +469,13 @@ body.light-mode footer {
         gap: 1.2rem;
     }
 
-    .hero-content h1 { font-size: 3.2rem; }
+    .hero-content h1 { font-size: 3.5rem; }
     .hero-content p { font-size: 1.4rem; }
-    .about h2 { font-size: 2.4rem; }
+    .about h2 { font-size: 2.6rem; }
     .about p { font-size: 1.3rem; }
+    
+    .metrics-section {
+        flex-direction: column;
+        gap: 2rem;
+    }
 }
